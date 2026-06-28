@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0f62fe?style=for-the-badge&logo=github&logoColor=white)](https://ketan-07.github.io/portfolio)
 [![GitHub](https://img.shields.io/badge/GitHub-Ketan--07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ketan-07/portfolio)
 
-> 🚀 **[View Live Portfolio →](https://ketan-07.github.io/portfolio)**
+> 🚀 **[View Live Portfolio →](https://ketan-07.github.io/Portfolio/)**
 
 A clean, modern, recruiter-friendly developer portfolio built with **pure HTML5, CSS3, and Vanilla JavaScript**. No frameworks. No build tools. Instant load.
 
